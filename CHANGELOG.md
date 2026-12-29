@@ -1,5 +1,28 @@
 # Changelog
 
+## v1.2.0 — 2026-12-29
+
+**D1–D3 re-rendered from the shared intelligence layer at v1.5, in SDLC `v1.6.1`, and five additions to "How to read this model".** The words were approved by David Facer on 12/29/2026 ("Yes, I approve everything on this page"), and drafted by DT2. No level, transition, verification or sustainment that this model writes itself changed.
+
+**What the layer changed since v1.3,** which this model rendered until now: at D2, Level D and the step and test into it say how Engineering, and the agents working with it, reach the personas; at D3, the test for Level C asks for a thesis revised after it was first issued, where it said after launch. The SDLC model's changelog says more.
+
+**What the notes now say:** when a level is reached; that a function means its people and its agents; who may give an approval at Level E of D5 and D7, which name no person; that the family's guardrail rule and no-guessing rule apply here; and that D1–D3 are read with the layer's own notes.
+
+**Every way a score can move:**
+
+| Dimension | A score taken against v1.1.0 may move |
+|---|---|
+| D2 | A D may read C where a requirement doesn't name the personas it serves, or where agents that work with Engineering don't read them there before they act, as their normal practice. |
+| D3 | A B may read C where the thesis was revised after it was first issued and before any launch. |
+| Any dimension | A level scored from its description or its verification alone may move, if the other didn't hold. A level lost only because the practice had gone past what it describes may be regained. |
+| Any dimension that names a function | Either way. Up, where a verification couldn't be applied to one person with several agents. Down, where a function's people have what the level asks and its agents don't. |
+| D5 and D7 | An E may read D where an agent approves its own proposals, or approves with no delegation by name and limits. A D may read E where it was held there only because an agent, and not a person, approves another's proposals within such a delegation. |
+| D8 | An E still needs D11 at D, so a D11 that moves below D takes D8's E with it. |
+
+A change at one level can move a score at any level above it, so D2's change at Level D can also move an E.
+
+Changed: the version line; five of the reading notes; D1–D3's three basis lines and four rendered lines; the README's link and tag; the short form's note of where D1–D3's cells come from. Every line keeps its number. Work Item OKF-TOGAF#306.
+
 ## v1.1.0 — 2026-11-18
 
 **D1–D3 re-rendered from the shared intelligence layer at v1.3, in SDLC `v1.5.0`.** This model renders D1–D3 from STD-SHARED-INTELLIGENCE, which moved from v1.2 to v1.3, ratified by David Facer on 2026-10-18 and released in SDLC `v1.5.0`. D1–D3 now measure how current the intelligence is when a question arrives, not how often it is updated. Eighteen rendered lines change, each the layer's own line at v1.5.0; the D1–D3 block keeps its length, so no line number in the matrix moves. SDLC's `v1.5.0` changelog says what changed in the layer.

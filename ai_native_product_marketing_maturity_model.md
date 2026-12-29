@@ -1,6 +1,6 @@
 # AI-Native Product Marketing Maturity Model
 
-**Version 1.1.0 — 2026-11-18.** Eleven dimensions, five levels (A–E). D1–D3 inherited by reference from STD-SHARED-INTELLIGENCE v1.3 (SDLC release v1.5.0); D10 inherited by reference from STD-EA-MM D10 at v1.1.2 (model text v1.1.1). The inherited text is rendered here from the sources at their tags. See `CHANGELOG.md`.
+**Version 1.2.0 — 2026-12-29.** Eleven dimensions, five levels (A–E). D1–D3 inherited by reference from STD-SHARED-INTELLIGENCE v1.5 (SDLC release v1.6.1); D10 inherited by reference from STD-EA-MM D10 at v1.1.2 (model text v1.1.1). The inherited text is rendered here from the sources at their tags. See `CHANGELOG.md`.
 
 ## Family maturity names
 
@@ -10,7 +10,7 @@ Names, descriptions and the general shape: family_maturity_levels.md in github.c
 
 ## How to read this model
 
-- D1–D3 and D10 are inherited by reference: D1–D3 from STD-SHARED-INTELLIGENCE v1.3, D10 from STD-EA-MM's Shared language. Their text is rendered here from the sources at their tags and is edited only there. D10 carries one vantage paragraph at E, which is this model's; D1–D3's are the standard's.
+- D1–D3 and D10 are inherited by reference: D1–D3 from STD-SHARED-INTELLIGENCE v1.5, D10 from STD-EA-MM's Shared language. Their text is rendered here from the sources at their tags and is edited only there. D10 carries one vantage paragraph at E, which is this model's; D1–D3's are the standard's. D1–D3 are read with the layer's own notes on how to read it, at its tag.
 
 - Product Marketing-specific readings on top of the shared D1–D3 text: D1, no delta beyond the shared text. D2, from this chair the function's asset is usually the buyer persona. D3, the monitoring feed is often this function's; the positioning thesis is not.
 
@@ -28,7 +28,7 @@ Names, descriptions and the general shape: family_maturity_levels.md in github.c
 
 - D9 is scored on how response evidence is gathered, linked, routed, and acted on, not on how fast the market answers. In calendar-bound markets such as K-12 districts, signal arrives on budget and school-year cycles; market-imposed signal latency is not itself a maturity deficit, and D9-E's "where signals permit" is read in that light.
 
-- D11 covers decision rights and enforcement, not the entire security programme or enterprise resource allocation. Compare STD-SDLC-MM D11 and STD-PDLC-MM D6.
+- D11 covers decision rights and enforcement, not the entire security programme or enterprise resource allocation. Compare STD-SDLC-MM D11 and STD-PDLC-MM D6. Where D5 or D7 asks at E for an approval and names no person, a person gives it, or an agent to which the delegation map (D11) gives that kind of approval by name and with limits, and never for a change that agent proposed itself. An agent acting within its delegation, as D8 has it at E, is not giving an approval.
 
 - Dimension order is presentation order, not a process. Dimensions are scored independently; ordinal levels are not averaged.
 
@@ -36,13 +36,13 @@ Names, descriptions and the general shape: family_maturity_levels.md in github.c
 
 - Status labels: Inherited · by reference means the text is the source's at the cited tag and is edited only there; Native means this model's own. Provenance is in each dimension's basis line, not in its status.
 
-- Every level A–D carries a transition to the next level and a verification. The transition says what to change; the verification names observable evidence of the destination capability that a reader can establish without asking the author. Every E level carries sustainment: how to preserve the capability and detect drift, rather than a transition to a further level.
+- Every level A–D carries a transition to the next level and a verification. The transition says what to change; the verification names observable evidence of the destination capability that a reader can establish without asking the author. Every E level carries sustainment: how to preserve the capability and detect drift, rather than a transition to a further level. A level is reached when its description and the verification of the step into it both hold. Level A has no step into it, and is reached on its description. A practice that has gone past what a level describes meets that description. Where a level calls something manual, or done by hand, that says what the level allows: a practice that has automated it still meets the description. Where a level keeps a decision for a person, it still needs the person.
 
-- A verification tests evidence, not craft. None asks whether the work was done well; each asks whether a stated condition holds and can be shown. Where a transition depends on another dimension — D8's step to E on D11 at D — the transition says so, which is the family's "what has to be true first."
+- A verification tests evidence, not craft. None asks whether the work was done well; each asks whether a stated condition holds and can be shown. Where a transition depends on another dimension — D8's step to E on D11 at D — the transition says so, which is the family's "what has to be true first." Every control this model describes is read by the family's guardrail rule, and every claim it asks an agent to make by the family's no-guessing rule. Each is stated once, in the SDLC model's repository, as `guardrail_rule.md` and `no_guessing_rule.md`: https://github.com/superdtf-0882/ai-native-sdlc-maturity-model/tree/v1.6.1
 
 - Score the normal operating capability against the full level definition. An isolated demonstration does not establish a standing practice. Where a verification depends on a condition that has not occurred during the review period, use a relevant historical case or a recorded controlled end-to-end exercise, alongside evidence that the capability operates routinely. The exercise must show the applicable records, authority checks, actions, and propagation; configuration alone is insufficient. Keep controlled evidence identified as such and separate from actual market outcomes. There is no need to manufacture a harmful incident or change real authority merely to obtain evidence.
 
-- Positioning, pricing, packaging, and release goals pertain to the Product Management function regardless of the role, department, or actor performing the work. Messaging pertains to the Product Marketing function, which translates and operationalizes that direction. Participation in shared intelligence does not create a separate departmental truth.
+- Positioning, pricing, packaging, and release goals pertain to the Product Management function regardless of the role, department, or actor performing the work. Messaging pertains to the Product Marketing function, which translates and operationalizes that direction. Participation in shared intelligence does not create a separate departmental truth. Wherever this model names a function or a team, it means the people and the agents who work in it. Where one person and several agents hold the functions between them, a level's verification is read across those roles, and what it asks of each function is still shown for each.
 
 - D6 measures whether the field can use current knowledge at the moment of a commercial conversation, not the quality of the content itself, which is D5. Sales owns commercial commitment; enablement never sets price or terms. That boundary holds at every level, so it is stated here and not in a level cell.
 
@@ -61,7 +61,7 @@ Names, descriptions and the general shape: family_maturity_levels.md in github.c
 
 **Status:** Inherited · by reference
 
-**Basis:** STD-SHARED-INTELLIGENCE v1.3 · 2026-10-18 (SDLC release v1.5.0), github.com/superdtf-0882/ai-native-sdlc-maturity-model/shared_intelligence_layer.md, by reference. Levels, transitions, verifications, and sustainment are rendered here from the standard at its tag and are edited only there
+**Basis:** STD-SHARED-INTELLIGENCE v1.5 · 2026-12-29 (SDLC release v1.6.1), github.com/superdtf-0882/ai-native-sdlc-maturity-model/shared_intelligence_layer.md, by reference. Levels, transitions, verifications, and sustainment are rendered here from the standard at its tag and are edited only there
 
 ### A — Nascent
 
@@ -117,7 +117,7 @@ D1, D2, and D3 operate as one converged intelligence layer that automatically ge
 
 **Status:** Inherited · by reference
 
-**Basis:** STD-SHARED-INTELLIGENCE v1.3 · 2026-10-18 (SDLC release v1.5.0), github.com/superdtf-0882/ai-native-sdlc-maturity-model/shared_intelligence_layer.md, by reference. Levels, transitions, verifications, and sustainment are rendered here from the standard at its tag and are edited only there
+**Basis:** STD-SHARED-INTELLIGENCE v1.5 · 2026-12-29 (SDLC release v1.6.1), github.com/superdtf-0882/ai-native-sdlc-maturity-model/shared_intelligence_layer.md, by reference. Levels, transitions, verifications, and sustainment are rendered here from the standard at its tag and are edited only there
 
 ### A — Nascent
 
@@ -145,13 +145,13 @@ Buyer and user personas are maintained in a shared system with common update dat
 
 **Transition from C to D**
 
-Make personas a directly consumed shared asset rather than a document distributed by the maintaining function. Product, Marketing, and Sales Enablement should draw from the same persona intelligence for their work, with no separately maintained set in any of them, while Engineering receives relevant user context through the requirements management system.
+Make personas a directly consumed shared asset rather than a document distributed by the maintaining function. Product, Marketing, and Sales Enablement should draw from the same persona intelligence for their work, with no separately maintained set in any of them, while Engineering, and the agents working with it, receive relevant user context through the requirements management system.
 
-**Verification:** Product, Marketing, and Sales Enablement work from the shared persona intelligence with no separately maintained persona in any of them, and Engineering reaches relevant user context from inside the requirements management system rather than from a distributed document.
+**Verification:** Product, Marketing, and Sales Enablement work from the shared persona intelligence with no separately maintained persona in any of them, and an engineer reaches relevant user context from inside the requirements management system rather than from a distributed document, and where agents work with Engineering, they read it there before they act, as their normal practice.
 
 ### D — Integral
 
-Personas are dynamic, continuously maintained shared assets fed by usage, research, and feedback data. Product, Marketing, and Sales Enablement consume them directly rather than commissioning or maintaining separate personas; each buyer and user persona is kept once, in the shared set. Engineering has connected access to relevant user context through the requirements management system. Each function still produces its own context-specific rendering manually.
+Personas are dynamic, continuously maintained shared assets fed by usage, research, and feedback data. Product, Marketing, and Sales Enablement consume them directly rather than commissioning or maintaining separate personas; each buyer and user persona is kept once, in the shared set. Engineering, and the agents that draft, review and build with it, reach relevant user context through the requirements management system: a requirement names the personas it serves, and an agent reads them there before it acts, as its normal practice. Each function still produces its own context-specific rendering manually.
 
 **Transition from D to E**
 
@@ -173,7 +173,7 @@ D1, D2, and D3 operate as one converged intelligence layer that automatically ge
 
 **Status:** Inherited · by reference
 
-**Basis:** STD-SHARED-INTELLIGENCE v1.3 · 2026-10-18 (SDLC release v1.5.0), github.com/superdtf-0882/ai-native-sdlc-maturity-model/shared_intelligence_layer.md, by reference. Levels, transitions, verifications, and sustainment are rendered here from the standard at its tag and are edited only there
+**Basis:** STD-SHARED-INTELLIGENCE v1.5 · 2026-12-29 (SDLC release v1.6.1), github.com/superdtf-0882/ai-native-sdlc-maturity-model/shared_intelligence_layer.md, by reference. Levels, transitions, verifications, and sustainment are rendered here from the standard at its tag and are edited only there
 
 ### A — Nascent
 
@@ -193,7 +193,7 @@ Competitive monitoring has a consistent AI-assisted method and one kept record, 
 
 Move from a record worked in episodes to a landscape kept current. Work the competitor, market, pricing, and messaging signals continuously, so that a competitor's change is in the record before anyone asks about it and a question is answered from the record as it stands. Maintain the positioning and strategic differentiation thesis as living intelligence rather than a launch artifact.
 
-**Verification:** A competitor's pricing, product, or messaging change is in the competitive record, dated, before anyone asks about it or circulates it by hand; a question about the landscape is answered from the record as it already stood, with any question that had to wait for new work recorded as a gap; and the positioning thesis carries a revision dated after launch.
+**Verification:** A competitor's pricing, product, or messaging change is in the competitive record, dated, before anyone asks about it or circulates it by hand; a question about the landscape is answered from the record as it already stood, with any question that had to wait for new work recorded as a gap; and the positioning thesis carries a revision dated after it was first issued.
 
 ### C — Continuous
 
